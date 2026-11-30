@@ -241,7 +241,13 @@ export default function Home() {
 
           <p className="text-xs text-slate-400">{metadata.attribution}</p>
 
-          <div className="pt-2">
+          <div className="pt-2 flex justify-center gap-5">
+            <Link
+              href="/regulamin"
+              className="text-xs text-slate-400 hover:text-slate-200 underline underline-offset-4 transition"
+            >
+              Regulamin
+            </Link>
             <Link
               href="/polityka-prywatnosci"
               className="text-xs text-slate-400 hover:text-slate-200 underline underline-offset-4 transition"
