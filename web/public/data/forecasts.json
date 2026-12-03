@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T07:28:26.618254",
+    "generated_at": "2026-12-03T07:48:56.165560",
     "model_name": "Agregator sondaży (model przestrzeni stanów)",
     "model_short": "Agregator sondaży",
     "architecture": "Additive log-ratio + filtr Kalmana, efekty pracowni estymowane z danych",
@@ -4008,13 +4008,13 @@
   ],
   "validation": {
     "n_evaluations": 140,
-    "coverage_80": 0.8186,
-    "mae_model": 1.4458,
-    "mae_random_walk": 1.5405,
-    "advantage_vs_random_walk": 0.2036,
+    "coverage_80": 0.8218,
+    "mae_model": 1.3925,
+    "mae_random_walk": 1.5822,
+    "advantage_vs_random_walk": 0.2544,
     "advantage_ci": [
-      0.0797,
-      0.3232
+      0.1299,
+      0.3745
     ],
     "advantage_is_significant": true
   }
